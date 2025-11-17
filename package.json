@@ -8,7 +8,9 @@
     "start": "node src/index.js",
     "dev": "node --watch src/index.js",
     "test": "node test/runTest.js",
-    "mock-server": "node test/mockServer.js"
+    "test:simple": "node test/simpleTest.js",
+    "mock-server": "node test/mockServer.js",
+    "generate-qr": "node test/generateQR.js"
   },
   "keywords": [
     "attendance",

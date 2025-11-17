@@ -22,3 +22,8 @@ Thumbs.db
 
 # Browser cache
 .cache/
+
+# Test artifacts
+test/qrcode.png
+test/qrcode.svg
+test/qrcode.html
