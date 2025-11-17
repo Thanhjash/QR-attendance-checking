@@ -1,0 +1,20 @@
+[
+  {
+    "username": "user1@vgu.edu.vn",
+    "password": "your_password_here",
+    "note": "Main account",
+    "createdAt": "2024-01-01T00:00:00.000Z"
+  },
+  {
+    "username": "user2@vgu.edu.vn",
+    "password": "your_password_here",
+    "note": "Secondary account",
+    "createdAt": "2024-01-01T00:00:00.000Z"
+  },
+  {
+    "username": "user3@vgu.edu.vn",
+    "password": "your_password_here",
+    "note": "Backup account",
+    "createdAt": "2024-01-01T00:00:00.000Z"
+  }
+]

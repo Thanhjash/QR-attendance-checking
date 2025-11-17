@@ -4,7 +4,6 @@ package-lock.json
 
 # User data
 data/accounts.json
-data/*.json
 *.log
 
 # Environment variables
