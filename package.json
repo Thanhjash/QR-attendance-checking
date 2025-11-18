@@ -11,7 +11,8 @@
     "test:simple": "node test/simpleTest.js",
     "mock-server": "node test/mockServer.js",
     "generate-qr": "node test/generateQR.js",
-    "web-app": "node server/server.js"
+    "web-app": "node server/server.js",
+    "web-app:optimized": "node server/serverOptimized.js"
   },
   "keywords": [
     "attendance",
