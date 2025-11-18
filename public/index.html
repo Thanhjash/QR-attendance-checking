@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QR Attendance - Điểm danh tự động</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>📱 QR Attendance</h1>
+      <p class="subtitle">Điểm danh tự động cho nhiều tài khoản</p>
+    </header>
+
+    <nav class="nav-tabs">
+      <a href="/" class="nav-tab active">Scanner</a>
+      <a href="/accounts.html" class="nav-tab">Tài khoản</a>
+      <a href="/history.html" class="nav-tab">Lịch sử</a>
+    </nav>
+
+    <main>
+      <!-- QR Scanner Section -->
+      <section class="card">
+        <h2>📸 Quét QR Code</h2>
+
+        <div id="reader" class="qr-reader"></div>
+
+        <div class="scanner-controls">
+          <button id="startScanner" class="btn btn-primary">
+            <span class="icon">📷</span> Bật Camera
+          </button>
+          <button id="stopScanner" class="btn btn-secondary" style="display: none;">
+            <span class="icon">⏹️</span> Dừng Camera
+          </button>
+        </div>
+
+        <div class="divider">
+          <span>HOẶC</span>
+        </div>
+
+        <div class="manual-input">
+          <label for="manualUrl">Nhập URL thủ công:</label>
+          <input
+            type="text"
+            id="manualUrl"
+            placeholder="https://moodle.vgu.edu.vn/mod/attendance/attendance.php?qrpass=XXX&sessid=XXX"
+          >
+          <button id="submitManualUrl" class="btn btn-primary">
+            <span class="icon">✅</span> Xác nhận
+          </button>
+        </div>
+      </section>
+
+      <!-- QR Info Section -->
+      <section id="qrInfoSection" class="card" style="display: none;">
+        <h2>📋 Thông tin QR Code</h2>
+        <div id="qrInfo" class="info-box"></div>
+        <button id="startAttendance" class="btn btn-success btn-large">
+          <span class="icon">🚀</span> Bắt đầu điểm danh
+        </button>
+      </section>
+
+      <!-- Progress Section -->
+      <section id="progressSection" class="card" style="display: none;">
+        <h2>⏳ Đang xử lý...</h2>
+        <div class="progress-info">
+          <div class="spinner"></div>
+          <p id="progressText">Đang khởi động bot...</p>
+        </div>
+      </section>
+
+      <!-- Results Section -->
+      <section id="resultsSection" class="card" style="display: none;">
+        <h2>📊 Kết quả</h2>
+        <div id="results"></div>
+        <button id="scanAgain" class="btn btn-primary">
+          <span class="icon">🔄</span> Quét QR mới
+        </button>
+      </section>
+
+      <!-- Account Status -->
+      <section class="card">
+        <h2>👥 Trạng thái</h2>
+        <div id="accountStatus" class="status-box">
+          <div class="status-item">
+            <span class="status-label">Số tài khoản:</span>
+            <span id="accountCount" class="status-value">-</span>
+          </div>
+          <div class="status-item">
+            <span class="status-label">Trạng thái server:</span>
+            <span id="serverStatus" class="status-value status-ok">●</span>
+          </div>
+        </div>
+        <a href="/accounts.html" class="btn btn-secondary btn-small">
+          Quản lý tài khoản →
+        </a>
+      </section>
+    </main>
+
+    <footer>
+      <p>⚠️ Sử dụng có trách nhiệm - Tuân thủ quy định nhà trường</p>
+    </footer>
+  </div>
+
+  <!-- QR Scanner Library -->
+  <script src="https://unpkg.com/html5-qrcode@2.3.8/html5-qrcode.min.js"></script>
+  <script src="/js/app.js"></script>
+</body>
+</html>

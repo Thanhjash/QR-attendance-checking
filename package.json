@@ -10,7 +10,8 @@
     "test": "node test/runTest.js",
     "test:simple": "node test/simpleTest.js",
     "mock-server": "node test/mockServer.js",
-    "generate-qr": "node test/generateQR.js"
+    "generate-qr": "node test/generateQR.js",
+    "web-app": "node server/server.js"
   },
   "keywords": [
     "attendance",

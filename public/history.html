@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lịch sử - QR Attendance</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>📜 Lịch sử điểm danh</h1>
+      <p class="subtitle">Xem lại các lần điểm danh trước đây</p>
+    </header>
+
+    <nav class="nav-tabs">
+      <a href="/" class="nav-tab">Scanner</a>
+      <a href="/accounts.html" class="nav-tab">Tài khoản</a>
+      <a href="/history.html" class="nav-tab active">Lịch sử</a>
+    </nav>
+
+    <main>
+      <!-- Controls -->
+      <section class="card">
+        <div class="history-controls">
+          <button id="refreshHistory" class="btn btn-primary">
+            <span class="icon">🔄</span> Làm mới
+          </button>
+          <button id="clearHistory" class="btn btn-danger">
+            <span class="icon">🗑️</span> Xóa lịch sử
+          </button>
+        </div>
+      </section>
+
+      <!-- History List -->
+      <section class="card">
+        <h2>📋 Danh sách lịch sử</h2>
+        <div id="historyList" class="history-list">
+          <div class="loading">Đang tải...</div>
+        </div>
+      </section>
+
+      <!-- Stats -->
+      <section class="card">
+        <h2>📊 Thống kê</h2>
+        <div id="stats" class="stats-grid">
+          <div class="stat-card">
+            <div class="stat-value" id="totalSessions">-</div>
+            <div class="stat-label">Tổng số lần</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value" id="totalSuccess">-</div>
+            <div class="stat-label">Thành công</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value" id="totalFailed">-</div>
+            <div class="stat-label">Thất bại</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value" id="successRate">-</div>
+            <div class="stat-label">Tỷ lệ thành công</div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>⚠️ Sử dụng có trách nhiệm - Tuân thủ quy định nhà trường</p>
+    </footer>
+  </div>
+
+  <script src="/js/history.js"></script>
+</body>
+</html>

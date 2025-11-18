@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quản lý tài khoản - QR Attendance</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>👥 Quản lý tài khoản</h1>
+      <p class="subtitle">Thêm, xóa, và quản lý tài khoản điểm danh</p>
+    </header>
+
+    <nav class="nav-tabs">
+      <a href="/" class="nav-tab">Scanner</a>
+      <a href="/accounts.html" class="nav-tab active">Tài khoản</a>
+      <a href="/history.html" class="nav-tab">Lịch sử</a>
+    </nav>
+
+    <main>
+      <!-- Add Account Form -->
+      <section class="card">
+        <h2>➕ Thêm tài khoản mới</h2>
+        <form id="addAccountForm" class="form">
+          <div class="form-group">
+            <label for="username">Username (Email):</label>
+            <input
+              type="email"
+              id="username"
+              placeholder="user@vgu.edu.vn"
+              required
+            >
+          </div>
+
+          <div class="form-group">
+            <label for="password">Password:</label>
+            <input
+              type="password"
+              id="password"
+              placeholder="Mật khẩu Moodle"
+              required
+            >
+          </div>
+
+          <div class="form-group">
+            <label for="note">Ghi chú (tùy chọn):</label>
+            <input
+              type="text"
+              id="note"
+              placeholder="VD: Tài khoản chính, Backup, ..."
+            >
+          </div>
+
+          <button type="submit" class="btn btn-success">
+            <span class="icon">✅</span> Thêm tài khoản
+          </button>
+        </form>
+      </section>
+
+      <!-- Accounts List -->
+      <section class="card">
+        <h2>📋 Danh sách tài khoản</h2>
+        <div id="accountsList" class="accounts-list">
+          <div class="loading">Đang tải...</div>
+        </div>
+      </section>
+
+      <!-- Info Box -->
+      <section class="card info-card">
+        <h3>💡 Lưu ý</h3>
+        <ul>
+          <li>Mật khẩu được lưu trên server của bạn, không gửi đi đâu khác</li>
+          <li>Mỗi tài khoản sẽ được xử lý trong session riêng biệt</li>
+          <li>Có thể thêm nhiều tài khoản để điểm danh cùng lúc</li>
+          <li>File lưu tại: <code>data/accounts.json</code></li>
+        </ul>
+      </section>
+    </main>
+
+    <footer>
+      <p>⚠️ Sử dụng có trách nhiệm - Tuân thủ quy định nhà trường</p>
+    </footer>
+  </div>
+
+  <script src="/js/accounts.js"></script>
+</body>
+</html>
